@@ -1,0 +1,11 @@
+import { Routes } from '@angular/router';
+import { Component } from '@angular/core';
+import { Home } from './home/home';
+import { Dashboard } from './dashboard/dashboard';
+import { Services } from './services/services';
+
+export const routes: Routes = [
+  { path: '', component: Home },
+  { path: 'dashboard', component:Dashboard },
+  { path: 'services', component: Services}
+];
